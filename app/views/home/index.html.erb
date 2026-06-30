@@ -1,0 +1,43 @@
+<div class="hello">
+  <h1>Hello, World 👋</h1>
+  <p>Your Rails <%= Rails::VERSION::STRING %> environment is up and running.</p>
+  <p class="ruby">Ruby <%= RUBY_VERSION %></p>
+
+  <div class="status">
+    <span class="dot"></span> Ready for the live coding interview
+  </div>
+</div>
+
+<style>
+  body { margin: 0; }
+  .hello {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(circle at top, #1e293b, #0f172a);
+    color: #e2e8f0;
+    text-align: center;
+  }
+  .hello h1 { font-size: 3rem; margin: 0 0 0.5rem; }
+  .hello p { margin: 0.25rem 0; color: #94a3b8; }
+  .hello .ruby { color: #f87171; font-weight: 600; }
+  .status {
+    margin-top: 2rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #334155;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    color: #cbd5e1;
+  }
+  .status .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+    margin-right: 6px;
+  }
+</style>
